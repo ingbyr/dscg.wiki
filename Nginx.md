@@ -1,3 +1,4 @@
+```bash
 server {
         listen 80;
         server_name log.hwsc.ingbyr.com;
@@ -27,3 +28,5 @@ server {
                 proxy_set_header Connection "upgrade";
         }
 }
+
+```
