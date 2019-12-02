@@ -1,3 +1,4 @@
+```bash
 dataset=wsc2009_01
 population_size=50
 offspring_size=200
@@ -19,3 +20,4 @@ evaluator=EvaluatorGoalDistanceConcurrent
 indicator=IndicatorBinary
 inner_plan_max_step=10
 max_state_size=10
+```
